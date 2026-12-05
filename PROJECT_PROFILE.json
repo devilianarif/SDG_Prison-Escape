@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "project": "SDG_Prison-Escape",
+  "category": "game",
+  "profile": "unity",
+  "foundation": {
+    "repository": "devilianarif/template-App-Master",
+    "version": "1.0.0",
+    "referencePackageVersion": "1.0.1",
+    "ref": "057f9b77406668b8f425d8c8765b0673435fe0c9",
+    "referenceKind": "verified reference commit; governance only"
+  },
+  "technology": "Unity 6000.2.14f1, C#, URP 17.2.0, Input System 1.16.0, 2D Animation 12.0.2",
+  "unity": {
+    "projectRoots": [
+      "."
+    ],
+    "editorVersion": "6000.2.14f1",
+    "entryScene": "Assets/Aset/Scenes/Manager.unity",
+    "buildSceneEntries": 6,
+    "enabledBuildScenes": 6
+  },
+  "paths": {
+    "source": [
+      "Assets/"
+    ],
+    "packages": [
+      "Packages/"
+    ],
+    "projectSettings": [
+      "ProjectSettings/"
+    ],
+    "docs": [
+      "README.md",
+      "docs/"
+    ],
+    "checkpoints": [
+      "docs/checkpoints/"
+    ],
+    "nativeConfiguration": [
+      ".config/",
+      ".plastic/",
+      ".vscode/",
+      "ignore.conf",
+      "Unity.gitignore",
+      "Prison Escape.slnx",
+      "SDG_Prison-Escape.slnx"
+    ]
+  },
+  "entrypoints": [
+    "Unity Hub: open repository root using recorded Editor version"
+  ],
+  "localhost": {
+    "applicable": false
+  },
+  "baseline": {
+    "head": "1d68e7bcf796bc5e8c75e8ede751d9e9b6938241",
+    "tree": "70f48a054256fb08d2d76ea5b56120780339e60d",
+    "trackedBlobs": 816,
+    "nativeProjectBlobs": 803,
+    "allMeta": 407,
+    "scenes": 41,
+    "prefabs": 34,
+    "csharp": 57
+  },
+  "currentStructure": {
+    "revision": "PRISON-REF-R01",
+    "date": "2026-12-06",
+    "physicalMoves": 0,
+    "branchPolicy": "MAIN_ONLY",
+    "scope": "Native Unity + Universal Governance; root metadata and external documentation only",
+    "qa": "Complete Git tree/hash verification planned; six Build Settings scene paths and .meta GUIDs matched; full dependency/GUID audit and runtime/build NOT RUN",
+    "release": "HOLD",
+    "pending": [
+      "Preserve both existing solution files and Plastic metadata; no deduplication or configuration cleanup",
+      "Unity package resolution, compile, Play Mode, target-platform build, Input System config linkage and full dependency audit require separate QA",
+      "Separate Prison-Escape repository not merged or modified"
+    ]
+  },
+  "status": "foundation-adopted-native-unity-layout"
+}
